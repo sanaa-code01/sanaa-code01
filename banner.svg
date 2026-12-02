@@ -7,7 +7,7 @@
   </linearGradient>
   <style>
     .name { font: 700 76px "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #1c1915; letter-spacing: -2px; }
-    .role { font: 500 26px "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #3a352f; }
+    .role { font: 500 24px "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #3a352f; }
     .tag  { font: 600 17px "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #ffffff; }
     .stop { font: 600 15px "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #1c1915; }
     .route { stroke-dasharray: 9 7; animation: move 2.4s linear infinite; }
@@ -20,10 +20,10 @@
 <rect x="1" y="1" width="1278" height="358" rx="18" fill="none" stroke="#1c1915" stroke-width="2"/>
 <rect x="64" y="70" width="8" height="150" rx="4" fill="#0f6fa8"/>
 <text x="96" y="148" class="name">Sanaa Daoud</text>
-<text x="98" y="196" class="role">Élève ingénieure en Génie Logiciel · ENSA Agadir</text>
+<text x="98" y="196" class="role">Élève ingénieure · Développement Logiciel et Applicatif · ENSA Agadir</text>
 <g transform="translate(98,236)">
-  <rect width="150" height="38" rx="8" fill="#0f6fa8"/><text x="75" y="25" text-anchor="middle" class="tag">Full-stack</text>
-  <rect x="162" width="120" height="38" rx="8" fill="#1c1915"/><text x="222" y="25" text-anchor="middle" class="tag">DevOps</text>
-  <rect x="294" width="190" height="38" rx="8" fill="#1c1915"/><text x="389" y="25" text-anchor="middle" class="tag">Stage PFE 2027</text>
+  <rect width="250" height="38" rx="8" fill="#0f6fa8"/><text x="125" y="25" text-anchor="middle" class="tag">Développement logiciel</text>
+  <rect x="262" width="190" height="38" rx="8" fill="#1c1915"/><text x="357" y="25" text-anchor="middle" class="tag">Applications web</text>
+  <rect x="464" width="180" height="38" rx="8" fill="#1c1915"/><text x="554" y="25" text-anchor="middle" class="tag">Stage PFE 2027</text>
 </g>
 </svg>
