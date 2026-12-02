@@ -17,10 +17,6 @@
 
 ## 🚗 Projet à la une — Covoiturage Maroc
 
-<a href="https://github.com/sanaa-code01/covoiturage-symfony">
-  <img src="covoiturage.png" alt="Covoiturage Maroc : carte réelle et trajets tracés sur la route" width="100%">
-</a>
-
 **Plateforme de covoiturage entre les villes du Maroc**, où le passager réserve **seulement la portion** du trajet qu'il parcourt.
 
 | | |
