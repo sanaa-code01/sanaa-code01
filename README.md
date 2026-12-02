@@ -1,59 +1,86 @@
-<h1 align="center">Sanaa Daoud</h1>
-
 <p align="center">
-  <b>Élève ingénieure en Génie Logiciel</b> · ENSA Agadir (diplôme en 2027)<br>
-  Développement full-stack · DevOps · Sécurité applicative
+  <img src="banner.svg" alt="Sanaa Daoud — Élève ingénieure en Génie Logiciel, ENSA Agadir" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sanaa-daoud-682a69370"><img src="https://img.shields.io/badge/LinkedIn-Sanaa%20Daoud-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Basée%20à-Agadir%2C%20Maroc-2E7D32" alt="Agadir, Maroc">
-  <img src="https://img.shields.io/badge/Recherche-stage%20PFE%202027-FF7043" alt="Recherche un stage PFE 2027">
+  <a href="https://www.linkedin.com/in/sanaa-daoud-682a69370"><img src="https://img.shields.io/badge/LinkedIn-Sanaa%20Daoud-0f6fa8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Agadir-Maroc-1c1915?style=for-the-badge" alt="Agadir, Maroc">
+  <img src="https://img.shields.io/badge/Disponible-Stage%20PFE%202027-0f6fa8?style=for-the-badge" alt="Disponible pour un stage PFE 2027">
 </p>
 
----
+<br>
 
-### À propos
+> Je construis des applications web **de bout en bout** : un modèle de données solide, des règles métier
+> **testées**, des interfaces soignées, et un projet qui s'installe en **une seule commande**.
 
-Je conçois des applications web complètes, du modèle de données jusqu'au déploiement :
-règles métier testées, interfaces soignées, environnements Docker reproductibles et intégration continue.
-Je m'intéresse aussi à la sécurité des applications (AppSec, DevSecOps).
+<br>
 
-### Projets à la une
+## 🚗 Projet à la une — Covoiturage Maroc
 
-| Projet | En bref | Stack |
-|---|---|---|
-| **[Covoiturage Maroc](https://github.com/sanaa-code01/covoiturage-symfony)** | Plateforme de covoiturage régional : réservation par portion de trajet, places comptées tronçon par tronçon, aucune surréservation (verrou pessimiste), carte et prix suggérés selon la distance routière réelle. 50 tests automatisés, CI GitHub Actions, installation en une commande. | Symfony 7.4, PHP 8.3, MySQL 8, Doctrine, Docker, OpenStreetMap |
-| **[ALEF 33](https://github.com/sanaa-code01/ALEF_33)** | Application de gestion des devis, commandes et factures pour une entreprise d'équipement professionnel ([site web](https://alef33.netlify.app)). | Application web, automatisation de processus |
-| **[MedConnect](https://github.com/sanaa-code01/medconnect)** | Application de gestion des dons de sang, réalisée en binôme. | Java EE |
+<a href="https://github.com/sanaa-code01/covoiturage-symfony">
+  <img src="covoiturage.png" alt="Covoiturage Maroc : carte réelle et trajets tracés sur la route" width="100%">
+</a>
 
-### Expériences
+**Plateforme de covoiturage entre les villes du Maroc**, où le passager réserve **seulement la portion** du trajet qu'il parcourt.
 
-- **AH DIGITAL, Technopark** — stage de développement : automatisation de tâches avec Notion et n8n.
-- **ALEF33 Professional Equipment** — stage d'application : automatisation des processus métier avec une application web.
-
-### Compétences
-
-**Back-end** &nbsp; PHP / Symfony · Java / Spring Boot · API REST · Doctrine ORM<br>
-**Front-end** &nbsp; Angular · React · Twig · HTML / CSS · Bootstrap<br>
-**Bases de données** &nbsp; MySQL · conception de modèles de données · migrations<br>
-**DevOps** &nbsp; Docker · Kubernetes · CI/CD (GitHub Actions, GitLab CI, Jenkins) · Linux<br>
-**Qualité** &nbsp; Tests automatisés (PHPUnit) · Git · méthodes agiles
+| | |
+|---|---|
+| 🎟️ **Réservation par portion** | les places sont comptées tronçon par tronçon, une place libérée à une étape est revendue |
+| 🔒 **Aucune surréservation** | même quand deux passagers réservent au même moment (verrou pessimiste MySQL) |
+| 🗺️ **Vraie carte** | trajets tracés sur la route réelle et prix suggéré selon la distance (OpenStreetMap, OSRM) |
+| ✅ **50 tests automatisés** | lancés à chaque push par GitHub Actions |
+| 🐳 **Une commande** | `docker compose up` installe et lance toute l'application |
 
 <p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/Symfony-000000?logo=symfony&logoColor=white" alt="Symfony">
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white" alt="Angular">
-  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <a href="https://github.com/sanaa-code01/covoiturage-symfony"><img src="https://img.shields.io/badge/Voir%20le%20projet-1c1915?style=for-the-badge&logo=github&logoColor=white" alt="Voir le projet"></a>
+  <img src="https://img.shields.io/badge/Symfony%207.4-000000?style=flat-square&logo=symfony&logoColor=white" alt="Symfony">
+  <img src="https://img.shields.io/badge/MySQL%208-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
 </p>
 
-### Formation
+<br>
 
-- **Cycle ingénieur, Génie Logiciel** — ENSA Agadir, Université Ibn Zohr (2024 – 2027)
-- **Classes préparatoires PSI** — Lycée Reda Slaoui, Agadir (2021 – 2024)
+## 📂 Autres projets
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [ALEF 33](https://github.com/sanaa-code01/ALEF_33)
+Application de gestion des **devis, commandes et factures** pour une entreprise d'équipement professionnel.
+Réalisée pendant mon stage, puis son site web : [alef33.netlify.app](https://alef33.netlify.app).
+
+</td>
+<td width="50%" valign="top">
+
+### [MedConnect](https://github.com/sanaa-code01/medconnect)
+Application JEE de **gestion des dons de sang**, réalisée en binôme.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 🛠️ Ma boîte à outils
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,symfony,java,spring,angular,react,html,css,bootstrap&perline=9" alt="Langages et frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=mysql,docker,kubernetes,githubactions,git,github,linux,nginx,postman&perline=9" alt="Données et DevOps">
+</p>
+
+<br>
+
+## 💼 Parcours
+
+| | |
+|---|---|
+| 🎓 **ENSA Agadir** · Cycle ingénieur, Génie Logiciel | 2024 – 2027 |
+| 💻 **AH DIGITAL, Technopark** · Stage de développement : automatisation avec Notion et n8n | Stage |
+| 🏭 **ALEF33 Professional Equipment** · Stage : application web de gestion des processus | Stage |
+| 📐 **CPGE PSI** · Lycée Reda Slaoui, Agadir | 2021 – 2024 |
+
+<br>
+
+<p align="center"><i>Je cherche un stage PFE à partir de 2027, partout au Maroc. N'hésitez pas à me contacter sur LinkedIn.</i></p>
